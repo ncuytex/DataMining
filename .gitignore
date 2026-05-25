@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.nbconvert/
+*.nbgrader/
+
+# Data — raw & intermediate (keep small processed samples if needed)
+data/raw/
+data/interim/
+*.csv
+*.xlsx
+*.json
+!data/external/*.md
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data mining / ML artifacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+mlruns/
+runs/
+wandb/
+
+# Logs & temporary files
+*.log
+*.tmp
+tmp/
